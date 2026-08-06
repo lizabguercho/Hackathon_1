@@ -1,4 +1,4 @@
-# Hackathon_1
+# Hackathon Project - Analyzing Medical Insurance Costs
 # 💰 Insurance Cost Insights
 
 A data-driven analysis of medical insurance costs using exploratory data analysis (EDA) and statistical techniques. This project investigates how demographic and lifestyle factors influence insurance charges and provides insights that can support pricing strategies, risk assessment, and healthcare decision-making.
@@ -70,7 +70,8 @@ Created visualizations to communicate key insights, including:
 
 ## 📁 Dataset
 
-**Medical Cost Personal Dataset**
+**Medical Cost Personal Dataset**  
+https://www.kaggle.com/datasets/mirichoi0218/insurance
 
 ---
 
