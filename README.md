@@ -70,8 +70,9 @@ Created visualizations to communicate key insights, including:
 
 ## 📁 Dataset
 
-**Medical Cost Personal Dataset**  
-https://www.kaggle.com/datasets/mirichoi0218/insurance
+This project uses the **Medical Cost Personal Dataset**, available on Kaggle:
+
+🔗 https://www.kaggle.com/datasets/mirichoi0218/insurance
 
 ---
 
