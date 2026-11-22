@@ -1,5 +1,5 @@
-# Hackathon Project - Analyzing Medical Insurance Costs
-# 💰 Insurance Cost Insights
+
+# 💰 Insurance Cost Insights - Hackathon Project
 
 A data-driven analysis of medical insurance costs using exploratory data analysis (EDA) and statistical techniques. This project investigates how demographic and lifestyle factors influence insurance charges and provides insights that can support pricing strategies, risk assessment, and healthcare decision-making.
 
